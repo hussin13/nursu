@@ -1,0 +1,22 @@
+NurseFlow Focus — بناء APK عبر GitHub بدون Android Studio
+
+1) فك ضغط ملف المشروع.
+2) في GitHub أنشئ Repository جديد باسم مثل:
+   NurseFlow-Focus
+3) افتح المستودع > Add file > Upload files.
+4) ارفع جميع محتويات هذا المجلد كما هي، بما فيها المجلد المخفي .github
+5) اضغط Commit changes.
+6) افتح تبويب Actions.
+7) اختر Build NurseFlow APK.
+8) إذا لم يبدأ تلقائياً، اضغط Run workflow.
+9) بعد نجاح البناء (علامة خضراء)، افتح التشغيل.
+10) انزل إلى قسم Artifacts وحمّل:
+    NurseFlow-Focus-APK
+11) فك الضغط وستجد:
+    NurseFlow-Focus-v5.0.apk
+12) انقل APK إلى جهاز Android وثبته.
+
+مهم:
+- التطبيق نفسه يعمل Offline.
+- فيديوهات YouTube تحتاج إنترنت فقط عند تشغيلها.
+- ملف APK الناتج هو Debug APK قابل للتثبيت للاستخدام الشخصي.
